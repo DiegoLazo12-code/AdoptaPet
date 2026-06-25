@@ -304,3 +304,102 @@
     align-items: flex-start;
   }
 }
+
+.app {
+  padding: 32px 18px 48px;
+}
+
+.app-header {
+  max-width: 860px;
+  margin: 0 auto 28px;
+  text-align: center;
+}
+
+.app-header h1 {
+  margin: 0 0 12px;
+  font-size: clamp(2rem, 3vw, 3rem);
+}
+
+.app-header p {
+  margin: 0;
+  color: var(--text);
+  font-size: 1rem;
+}
+
+.filtro-especie {
+  max-width: 860px;
+  margin: 0 auto 24px;
+  padding: 0 12px;
+}
+
+.filtro-especie__label {
+  margin-bottom: 10px;
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.filtro-especie__controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+}
+
+.filtro-especie__button {
+  border: 1px solid var(--border);
+  background: var(--bg);
+  color: var(--text-h);
+  padding: 0.75rem 1rem;
+  border-radius: 999px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease, border-color 0.2s ease;
+}
+
+.filtro-especie__button:hover {
+  background: rgba(170, 59, 255, 0.08);
+}
+
+.filtro-especie__button--active {
+  border-color: var(--accent-border);
+  background: var(--accent-bg);
+  color: var(--accent);
+}
+
+.filtro-especie__select-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  align-items: flex-start;
+}
+
+.filtro-especie__select-label {
+  font-size: 0.95rem;
+  color: var(--text-h);
+}
+
+.filtro-especie__select {
+  width: 100%;
+  max-width: 320px;
+  border: 1px solid var(--border);
+  border-radius: 12px;
+  padding: 0.85rem 1rem;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.lista-mascotas {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 24px;
+  max-width: 1120px;
+  margin: 0 auto;
+  padding: 0 12px;
+}
+
+@media (max-width: 640px) {
+  .app {
+    padding: 24px 12px 36px;
+  }
+}
