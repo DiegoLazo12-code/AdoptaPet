@@ -1,0 +1,31 @@
+Etapa 1:
+sin ia
+
+
+Etapa 2:
+- Le pedi que si me podia order los datos para el sitio
+Fue util ya que asi hace que se vea mas ordenado y entendible
+y que aplica un estilo facil 
+
+
+Etapa 3:
+- Asigando de la id 
+
+
+
+Etapa 4:
+- Le agrege un filtro para seleccionar que mascota elegir
+Si fue util ya que asi se puede buscar mas rapido y sencillo
+en vez en ir bajando y tratar de encontrarlo
+
+
+Etapa 5:
+- Agrege un contador para las urgencias
+fue util ya que asi se puede saber cual mascota nesecesitaria 
+la adopcion urgente
+
+
+
+
+
+

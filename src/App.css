@@ -294,6 +294,41 @@
   color: #2f6b2d;
 }
 
+.mascota-card--urgente {
+  border-color: #ff6b6b;
+  background: rgba(255, 107, 107, 0.12);
+}
+
+.mascota-card--urgente .mascota-card__badge,
+.mascota-card--urgente .mascota-card__urgent-badge {
+  background: #ffebeb;
+  color: #b61616;
+}
+
+.mascota-card__urgent-badge {
+  display: inline-flex;
+  margin-top: 6px;
+  padding: 0.4rem 0.7rem;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: #9b111e;
+  background: rgba(255, 108, 108, 0.16);
+}
+
+.app-urgent-count {
+  max-width: 820px;
+  margin: 0 auto 24px;
+  padding: 16px 18px;
+  border-radius: 16px;
+  background: rgba(255, 108, 108, 0.12);
+  border: 1px solid rgba(255, 108, 108, 0.24);
+  color: #7d1010;
+  font-weight: 700;
+  text-align: center;
+}
+
 @media (max-width: 640px) {
   .mascota-card {
     padding: 18px;
@@ -324,6 +359,36 @@
   margin: 0;
   color: var(--text);
   font-size: 1rem;
+}
+
+.app-search {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+  max-width: 420px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.app-search__label {
+  display: block;
+  font-size: 0.95rem;
+  color: var(--text-h);
+  font-weight: 600;
+}
+
+.app-search__input {
+  width: 100%;
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 0.95rem 1rem;
+  background: var(--bg);
+  color: var(--text-h);
+  font: inherit;
+}
+
+.app-search__input:focus {
+  outline: 2px solid rgba(170, 59, 255, 0.3);
 }
 
 .filtro-especie {
@@ -396,6 +461,18 @@
   max-width: 1120px;
   margin: 0 auto;
   padding: 0 12px;
+}
+
+.app-empty-state {
+  max-width: 820px;
+  margin: 24px auto;
+  padding: 20px 22px;
+  border: 1px solid rgba(170, 59, 255, 0.25);
+  background: rgba(170, 59, 255, 0.06);
+  border-radius: 18px;
+  color: var(--text-h);
+  font-size: 1rem;
+  text-align: center;
 }
 
 @media (max-width: 640px) {
