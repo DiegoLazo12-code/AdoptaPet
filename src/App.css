@@ -182,3 +182,125 @@
     border-right-color: var(--border);
   }
 }
+
+.mascota-card {
+  background: #fff;
+  border: 1px solid var(--border);
+  border-radius: 20px;
+  box-shadow: var(--shadow);
+  padding: 24px;
+  max-width: 420px;
+  margin: 24px auto;
+  text-align: left;
+  transition: transform 0.24s ease, border-color 0.24s ease, box-shadow 0.24s ease;
+}
+
+.mascota-card:hover {
+  transform: translateY(-4px);
+  box-shadow: rgba(0, 0, 0, 0.12) 0 18px 30px -16px;
+}
+
+.mascota-card__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 16px;
+  margin-bottom: 18px;
+}
+
+.mascota-card__name {
+  margin: 0;
+  font-size: 1.5rem;
+  color: var(--text-h);
+}
+
+.mascota-card__badge {
+  display: inline-flex;
+  padding: 0.5rem 0.85rem;
+  border-radius: 999px;
+  font-size: 0.82rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.mascota-card__details {
+  display: grid;
+  gap: 12px;
+}
+
+.mascota-card__detail {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 12px;
+  align-items: baseline;
+  line-height: 1.55;
+}
+
+.mascota-card__label {
+  font-weight: 700;
+  color: var(--text-h);
+}
+
+.mascota-card__features {
+  margin-top: 20px;
+  display: grid;
+  gap: 10px;
+}
+
+.mascota-card__chip-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-top: 8px;
+}
+
+.mascota-card__chip {
+  display: inline-flex;
+  padding: 0.55rem 0.75rem;
+  background: #f4f3ec;
+  border-radius: 999px;
+  font-size: 0.92rem;
+  color: var(--text);
+}
+
+.mascota-card--perro {
+  border-color: #a5d8ff;
+  background: rgba(175, 221, 255, 0.28);
+}
+
+.mascota-card--perro .mascota-card__badge {
+  background: #d1ecff;
+  color: #1f4a7b;
+}
+
+.mascota-card--gato {
+  border-color: #f1d4ff;
+  background: rgba(241, 212, 255, 0.25);
+}
+
+.mascota-card--gato .mascota-card__badge {
+  background: #f7d9ff;
+  color: #6a2c7a;
+}
+
+.mascota-card--otro {
+  border-color: #d7f5d1;
+  background: rgba(216, 255, 209, 0.2);
+}
+
+.mascota-card--otro .mascota-card__badge {
+  background: #eafbe7;
+  color: #2f6b2d;
+}
+
+@media (max-width: 640px) {
+  .mascota-card {
+    padding: 18px;
+  }
+
+  .mascota-card__header {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
